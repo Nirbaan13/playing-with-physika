@@ -1,4 +1,4 @@
-# Modern Padarth Vijnanam (पदार्थ विज्ञानम्)
+# Playing with Physica
 
 Interactive visualizations of modern physics built from real experiments and hosted on GitHub Pages.
 
