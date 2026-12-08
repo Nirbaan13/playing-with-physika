@@ -1,4 +1,4 @@
-# Playing with Physica
+# Playing with Physika
 
 Interactive visualizations of modern physics built from real experiments and hosted on GitHub Pages.
 
