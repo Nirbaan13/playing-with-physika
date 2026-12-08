@@ -159,22 +159,24 @@
       H - 12
     );
 
-    // TWO BIG CLEAR CLOCKS on the left
-    const clockX = 54;
-    drawBigClock(clockX, 82, 24, state.highPhase, "#3ecfbe", "High Clock", "100% speed (fast)");
+    // TWO BIG CLEAR CLOCKS on the left (compact on mobile so they never overlap the path)
+    const mobile = W < 580;
+    const clockX = mobile ? 34 : 54;
+    const clockR = mobile ? 18 : 24;
+    drawBigClock(clockX, 78, clockR, state.highPhase, "#3ecfbe", "High Clock", "100%");
     drawBigClock(
       clockX,
-      H - 102,
-      24,
+      H - 96,
+      clockR,
       state.lowPhase,
       m > 0.01 ? "#e8a35c" : "#3ecfbe",
       "Low Clock",
-      (lowRate * 100).toFixed(0) + "% speed" + (m > 0.01 ? " (slower!)" : "")
+      (lowRate * 100).toFixed(0) + "%" + (m > 0.01 ? " (slow)" : "")
     );
 
-    // Flying spacecraft/axle path on the right 65% of canvas
-    const startX = W * 0.34;
-    const endX = W - 44;
+    // Flying spacecraft/axle path on the right side of canvas
+    const startX = mobile ? W * 0.46 : W * 0.36;
+    const endX = W - (mobile ? 24 : 44);
     const startY = 86;
     const drop = m * (H - 178); // bends smoothly downward as mass increases!
 

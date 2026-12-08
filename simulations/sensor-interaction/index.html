@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Sofia+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="sensor_interaction.css" />
+  <link rel="stylesheet" href="../../assets/steps.css" />
   <script type="text/javascript" async
     src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML">
   </script>
@@ -56,6 +57,12 @@
     </section>
 
     <section class="lab" aria-label="Interactive sensor mechanism lab">
+      <ol class="steps-bar" aria-label="How to test this lab">
+        <li><strong>Step 1: Short vs. long probe light</strong>In Tab 1, drag Probe Wavelength from Sharp Blue (big kick, no stripes) to Blurry Red (gentle, stripes return!).</li>
+        <li><strong>Step 2: Switch to Tab 2</strong>Open <em>Orthogonal Path Tagging</em> to see interference disappear even with zero mechanical kick.</li>
+        <li><strong>Step 3: Rotate the tag angle</strong>Slide the angle from 0&deg; to 90&deg; and watch perpendicular waves fail to cancel each other.</li>
+      </ol>
+
       <div class="mode-bar" role="tablist" aria-label="Choose sensor mechanism">
         <button type="button" class="mode-btn is-active" data-mode="microscope" role="tab" aria-selected="true">
           1. Probe Photon Scattering (Feynman Microscope)

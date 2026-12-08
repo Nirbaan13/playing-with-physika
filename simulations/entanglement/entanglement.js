@@ -902,9 +902,11 @@
 
     ctx.fillStyle = "#ecf3f8";
     ctx.textAlign = "left";
-    ctx.font = (mobile ? "600 12px" : "600 13.5px") + ' "Plus Jakarta Sans", sans-serif';
+    ctx.font = (mobile ? "600 11px" : "600 13.5px") + ' "Plus Jakarta Sans", sans-serif';
     ctx.fillText(
-      "Step 2: Alice & Bob compare a sample over normal radio (speed c) to check Bell Score S",
+      mobile
+        ? "Compare sample over radio to check Bell Score S:"
+        : "Step 2: Alice & Bob compare a sample over normal radio (speed c) to check Bell Score S",
       padX,
       boxY + 32
     );
@@ -931,16 +933,20 @@
     ctx.stroke();
 
     ctx.fillStyle = "#ecf3f8";
-    ctx.font = '600 11.5px "Plus Jakarta Sans", sans-serif';
+    ctx.font = '600 11px "Plus Jakarta Sans", sans-serif';
     ctx.textAlign = "center";
-    ctx.fillText("Spy Alarm Threshold (S = 2.00)", threshX, barY + barH + 22);
+    ctx.fillText("Spy Alarm (S = 2.00)", threshX, barY + barH + 22);
 
     ctx.textAlign = "left";
     ctx.fillStyle = state.qkdS > 2.05 ? "#3ecfbe" : "#e57a73";
-    ctx.font = (mobile ? "600 12px" : "600 14px") + ' "Plus Jakarta Sans", sans-serif';
+    ctx.font = (mobile ? "600 11.5px" : "600 14px") + ' "Plus Jakarta Sans", sans-serif';
     ctx.fillText(
       state.qkdS > 2.05
-        ? "S = " + state.qkdS.toFixed(2) + " > 2.00 : Entanglement intact! No spy tapped the line. Secret key accepted."
+        ? mobile
+          ? "S = " + state.qkdS.toFixed(2) + " > 2.00: SECURE! Key accepted."
+          : "S = " + state.qkdS.toFixed(2) + " > 2.00 : Entanglement intact! No spy tapped the line. Secret key accepted."
+        : mobile
+        ? "S = " + state.qkdS.toFixed(2) + " ≤ 2.00: SPY CAUGHT! Key discarded."
         : "S = " + state.qkdS.toFixed(2) + " ≤ 2.00 : ALARM! Eve's measurement broke entanglement. Secret key discarded!",
       padX,
       boxY + boxH - 22

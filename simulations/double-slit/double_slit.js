@@ -310,14 +310,17 @@
     ctx.textAlign = "left";
     ctx.fillStyle = "#8aa3b5";
     const { V } = getDuality();
-    const physicsStatus =
-      state.slits !== "both"
-        ? "Single slit open: diffraction envelope only"
-        : state.coupling === 0
-        ? "No slit sensor: coherent wave interference (V = 1.00)"
-        : state.coupling >= 0.99
-        ? "Full slit sensor: which-path recorded, interference gone (V = 0.00)"
-        : "Partial slit sensor: partial decoherence (V = " + V.toFixed(2) + ")";
+    const physicsStatus = mobile
+      ? state.slits !== "both"
+        ? "1 slit open"
+        : "Sensor " + Math.round(state.coupling * 100) + "% (V=" + V.toFixed(2) + ")"
+      : state.slits !== "both"
+      ? "Single slit open: diffraction envelope only"
+      : state.coupling === 0
+      ? "No slit sensor: coherent wave interference (V = 1.00)"
+      : state.coupling >= 0.99
+      ? "Full slit sensor: which-path recorded, interference gone (V = 0.00)"
+      : "Partial slit sensor: partial decoherence (V = " + V.toFixed(2) + ")";
     ctx.fillText(physicsStatus, 12, 19);
 
     ctx.textAlign = "right";

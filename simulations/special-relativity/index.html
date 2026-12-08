@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Sofia+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="relativity.css" />
+  <link rel="stylesheet" href="../../assets/steps.css" />
   <script type="text/javascript" async
     src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML">
   </script>
@@ -73,13 +74,13 @@
     <section class="lab" aria-label="Interactive demonstration">
       <div class="lab-intro">
         <h2>Watch it happen</h2>
-        <p>
-          Drag the speed slider. The left clock sits still on Earth.
-          The right clock rides a spaceship. Both light clocks bounce a pulse of light
-          between mirrors, but because light's speed is fixed, the moving clock's pulse
-          takes a longer zigzag path, so that clock ticks slower.
-        </p>
       </div>
+
+      <ol class="steps-bar" aria-label="How to test this lab">
+        <li><strong>Step 1: Push speed near c</strong>Drag the spaceship speed slider from 0% up toward 99% of light speed.</li>
+        <li><strong>Step 2: Compare the zigzag</strong>Watch the ship's light pulse trace a longer diagonal path at fixed speed c, making its clock tick slower.</li>
+        <li><strong>Step 3: Switch tabs</strong>Explore <em>Length shrinks</em> and <em>Light shifts color</em> to see all three relativistic effects live.</li>
+      </ol>
 
       <div class="mode-bar" role="tablist" aria-label="Choose what to explore">
         <button type="button" class="mode-btn is-active" data-mode="lightclock" role="tab" aria-selected="true" onclick="setMode('lightclock')">Light clock</button>

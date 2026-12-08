@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Sofia+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="double_slit.css" />
+  <link rel="stylesheet" href="../../assets/steps.css" />
   <script type="text/javascript" async
     src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML">
   </script>
@@ -57,12 +58,13 @@
     <section class="lab" aria-label="Interactive double-slit laboratory">
       <div class="lab-intro">
         <h2>Test it yourself</h2>
-        <p>
-          Fire individual particles one at a time or in a beam. Slide the <strong>Physical Slit Sensor</strong>
-          from 0% to 100% to watch the stripes wash out, then toggle <strong>Who is watching</strong>
-          to see that human observation changes nothing.
-        </p>
       </div>
+
+      <ol class="steps-bar" aria-label="How to test this lab">
+        <li><strong>Step 1: Watch stripes build</strong>Click <em>Fire +500</em> with the slit sensor at 0% to see wave stripes appear from single dots.</li>
+        <li><strong>Step 2: Test human eyes</strong>Switch <em>Who is looking?</em> between Human, Computer, and Empty Room. Notice nothing changes!</li>
+        <li><strong>Step 3: Turn on the sensor</strong>Slide <em>Physical Slit Sensor</em> to 100% and fire again. Now the stripes vanish into two bands.</li>
+      </ol>
 
       <div class="canvas-wrap">
         <canvas id="ds-canvas" aria-label="Interactive double-slit experiment visualization"></canvas>

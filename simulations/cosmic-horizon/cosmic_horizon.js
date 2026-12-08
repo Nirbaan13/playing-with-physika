@@ -303,29 +303,33 @@
       ctx.arc(px, trackY, 18, 0, Math.PI * 2);
       ctx.fill();
 
-      // Tug-of-war readout at top of canvas
+      // Tug-of-war readout at top of canvas (responsive for mobile)
+      const mobile = W < 580;
       const netSpeed = 1.0 - p.vStretch;
       ctx.textAlign = "left";
-      ctx.font = '600 13px "Plus Jakarta Sans", sans-serif';
+      ctx.font = (mobile ? "600 11.5px" : "600 13px") + ' "Plus Jakarta Sans", sans-serif';
       ctx.fillStyle = "#3ecfbe";
-      ctx.fillText("← Photon swimming left: 1.00 c", 22, 32);
+      ctx.fillText("← Light swimming left: 1.00 c", 18, 28);
 
       ctx.fillStyle = p.vStretch > 1 ? "#e57a73" : "#e8a35c";
-      ctx.fillText("→ Space treadmill pulling right: " + p.vStretch.toFixed(2) + " c", 22, 54);
+      ctx.fillText("→ Space stretching right: " + p.vStretch.toFixed(2) + " c", 18, 48);
 
-      ctx.textAlign = "right";
-      ctx.fillStyle = netSpeed > 0 ? "#3ecfbe" : "#e57a73";
-      ctx.fillText(
+      const netLabel =
         p.status === "arrived"
           ? "ARRIVED AT EARTH!"
           : p.status === "escaped"
           ? "SWEPT AWAY FOREVER"
           : netSpeed > 0
-          ? "Net motion: Closer to Earth (+" + netSpeed.toFixed(2) + " c)"
-          : "Net motion: Dragged backward (" + netSpeed.toFixed(2) + " c)",
-        W - 22,
-        38
-      );
+          ? "Net: Closer (+" + netSpeed.toFixed(2) + " c)"
+          : "Net: Dragged back (" + netSpeed.toFixed(2) + " c)";
+      ctx.fillStyle = netSpeed > 0 ? "#3ecfbe" : "#e57a73";
+      if (mobile) {
+        ctx.textAlign = "left";
+        ctx.fillText(netLabel, 18, 68);
+      } else {
+        ctx.textAlign = "right";
+        ctx.fillText(netLabel, W - 20, 38);
+      }
     } else {
       ctx.textAlign = "center";
       ctx.fillStyle = "#93aab9";
