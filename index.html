@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Playing with Physika | Interactive Physics Labs</title>
-  <meta name="description" content="Interactive physics visualizations built from real experiments: special relativity, the double-slit experiment, quantum sensors, entanglement, cosmic horizons, and curved spacetime." />
+  <title>Playing with Physika | Interactive Physics Simulations</title>
+  <meta name="description" content="Interactive physics simulations built from original papers: double-slit decoherence, quantum sensors, Bell's inequality, special relativity, cosmic horizons, and gravitational time dilation." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Playing with Physika | Interactive Physics Labs" />
-  <meta property="og:description" content="6 interactive physics simulations that bust famous pop-science myths using real equations and peer-reviewed experiments: Double-Slit, Quantum Sensors, Entanglement, Special Relativity, Cosmic Horizons, and General Relativity." />
+  <meta property="og:title" content="Playing with Physika" />
+  <meta property="og:description" content="Interactive simulations testing famous physics misconceptions using real equations from peer-reviewed experiments." />
   <meta property="og:url" content="https://nirbaan13.github.io/playing-with-physika/" />
   <meta property="og:image" content="https://nirbaan13.github.io/playing-with-physika/assets/youtube-banner.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -23,30 +23,32 @@
   <nav class="site-nav" aria-label="Primary">
     <div class="nav-inner">
       <a class="nav-brand" href="index.html">
-        <img class="nav-logo" src="assets/logo.jpg" alt="Playing with Physika logo" width="38" height="38" />
+        <img class="nav-logo" src="assets/logo.jpg" alt="Playing with Physika logo" width="36" height="36" />
         <span class="nav-title">Playing with Physika</span>
       </a>
       <div class="nav-links">
-        <a href="#labs">Simulations</a>
-        <a href="#approach">About</a>
+        <a href="#simulations">Simulations</a>
+        <a href="#notes">Notes &amp; Math</a>
+        <a href="https://github.com/Nirbaan13/playing-with-physika" target="_blank" rel="noopener">Source</a>
       </div>
     </div>
   </nav>
 
   <header class="hero">
-    <p class="eyebrow">Interactive Physics Observatory</p>
-    <h1>See what the physics actually does.</h1>
+    <p class="eyebrow">Interactive Physics Notebook</p>
+    <h1>Playing with Physika</h1>
     <p class="lede">
-      A growing collection of interactive labs built around real experiments and equations.
-      Move the sliders, test famous pop-science myths yourself, and watch how nature actually responds.
+      I started building these simulations because a lot of popular physics explanations felt misleading:
+      human eyes "collapsing" light, entanglement texting faster than light, or gravity explained with a rubber sheet.
+      Each page below lets you play with the actual equations from the original papers and see what really happens.
     </p>
   </header>
 
   <main>
-    <section id="labs" class="catalog" aria-label="Interactive simulations">
+    <section id="simulations" class="catalog" aria-label="Interactive simulations">
       <div class="section-head">
-        <h2>Interactive Labs</h2>
-        <p>Every animation runs live in your browser using the actual equations from peer-reviewed experiments.</p>
+        <h2>Simulations</h2>
+        <p>Click any experiment below. Everything runs directly in the browser using vanilla JavaScript and HTML5 Canvas.</p>
       </div>
 
       <div class="sim-grid">
@@ -75,16 +77,13 @@
             </svg>
           </div>
           <div class="sim-body">
-            <div class="sim-meta">
-              <span class="sim-tag">Quantum Mechanics</span>
-              <span class="sim-num">01</span>
-            </div>
+            <span class="sim-tag">Quantum Mechanics</span>
             <h3>Double-Slit Experiment: Sensor vs. Myth</h3>
             <p>
-              Does human consciousness collapse light? Dial a physical slit sensor from 0% to 100%,
-              switch who is watching, and see why only physical interaction destroys the stripes.
+              Does looking at light with your eyes change its behavior? Dial a physical which-path sensor from 0% to 100%,
+              toggle whether anyone is watching, and watch interference obey <em>V</em><sup>2</sup> + <em>D</em><sup>2</sup> = 1.
             </p>
-            <span class="sim-cta">Open lab &rarr;</span>
+            <span class="sim-cta">Run the double-slit test &rarr;</span>
           </div>
         </a>
 
@@ -106,16 +105,13 @@
             </svg>
           </div>
           <div class="sim-body">
-            <div class="sim-meta">
-              <span class="sim-tag">Quantum Measurement</span>
-              <span class="sim-num">02</span>
-            </div>
+            <span class="sim-tag">Quantum Measurement</span>
             <h3>How a Quantum Sensor Interferes</h3>
             <p>
-              Zoom right into the slits. Watch short-wavelength probe photons kick electrons,
-              and see how perpendicular polarization tags stop wave cancellation even with zero kick.
+              Zoom right into the slits to see both ways a detector kills interference: probe-photon momentum kicks
+              (Feynman's microscope) and zero-kick orthogonal polarization tagging.
             </p>
-            <span class="sim-cta">Open lab &rarr;</span>
+            <span class="sim-cta">Zoom into the slits &rarr;</span>
           </div>
         </a>
 
@@ -135,16 +131,13 @@
             </svg>
           </div>
           <div class="sim-body">
-            <div class="sim-meta">
-              <span class="sim-tag">Quantum Nonlocality</span>
-              <span class="sim-num">03</span>
-            </div>
+            <span class="sim-tag">Quantum Nonlocality</span>
             <h3>Entanglement &amp; No-Signaling</h3>
             <p>
-              Try to text Mars faster than light using entangled spins. See why Bob always gets
-              50/50 random noise, then run a live CHSH Bell test to beat classical physics.
+              Try to text Mars faster than light by flipping Alice's spin. See why Bob always gets 50/50 noise,
+              run a CHSH Bell test (<em>S</em> &le; 2 vs. 2&radic;2), and catch a spy using Ekert's 1991 protocol.
             </p>
-            <span class="sim-cta">Open lab &rarr;</span>
+            <span class="sim-cta">Try to text Mars &rarr;</span>
           </div>
         </a>
 
@@ -165,16 +158,13 @@
             </svg>
           </div>
           <div class="sim-body">
-            <div class="sim-meta">
-              <span class="sim-tag">Relativity</span>
-              <span class="sim-num">04</span>
-            </div>
-            <h3>Special Relativity</h3>
+            <span class="sim-tag">Special Relativity</span>
+            <h3>Light Clocks, Length &amp; Redshift</h3>
             <p>
-              Push a spaceship up to 99% of light speed and watch Einstein's light clock tick slower,
-              lengths contract along motion, and transmitted light shift red.
+              Push a spaceship up to 99% of light speed and see how a fixed speed of light forces
+              moving clocks to tick slower, lengths to contract, and light to shift red.
             </p>
-            <span class="sim-cta">Open lab &rarr;</span>
+            <span class="sim-cta">Fly near light speed &rarr;</span>
           </div>
         </a>
 
@@ -196,16 +186,13 @@
             </svg>
           </div>
           <div class="sim-body">
-            <div class="sim-meta">
-              <span class="sim-tag">Cosmology</span>
-              <span class="sim-num">05</span>
-            </div>
+            <span class="sim-tag">Cosmology</span>
             <h3>Why Some Light Can Never Reach Earth</h3>
             <p>
-              Simulate the expanding universe from the Big Bang. Adjust Dark Energy and Hubble expansion,
-              and fire a photon toward Earth to see where the cosmic point of no return lies.
+              Watch a photon swim against an expanding space treadmill using the flat &Lambda;CDM Friedmann equation,
+              and see why a 13.8-billion-year-old universe is 46.5 billion light-years in radius.
             </p>
-            <span class="sim-cta">Open lab &rarr;</span>
+            <span class="sim-cta">Launch a photon &rarr;</span>
           </div>
         </a>
 
@@ -227,50 +214,41 @@
             </svg>
           </div>
           <div class="sim-body">
-            <div class="sim-meta">
-              <span class="sim-tag">General Relativity</span>
-              <span class="sim-num">06</span>
-            </div>
+            <span class="sim-tag">General Relativity</span>
             <h3>Gravity Without the Rubber Sheet</h3>
             <p>
-              Forget the circular trampoline analogy. See live clocks tick slower near a massive star
-              and watch uneven time curve falling probes and bend starlight.
+              Skip the circular trampoline analogy. Compare a high clock and a low clock near a massive star,
+              watch uneven time curve paths inward, and recreate the 1919 eclipse star shift.
             </p>
-            <span class="sim-cta">Open lab &rarr;</span>
+            <span class="sim-cta">Compare the two clocks &rarr;</span>
           </div>
         </a>
       </div>
     </section>
 
-    <section id="approach" class="principles" aria-label="How this site is built">
-      <div class="principle-grid">
-        <article>
-          <h3>Real equations under the hood</h3>
-          <p>
-            Nothing here is hand-drawn cartoon animation. Every curve, particle hit, and correlation
-            comes directly from the real formulas of relativity and quantum mechanics.
-          </p>
-        </article>
-        <article>
-          <h3>Test the myths yourself</h3>
-          <p>
-            Instead of repeating vague pop-science slogans, each lab lets you flip the controls
-            and see for yourself which physical interactions actually change the result.
-          </p>
-        </article>
-        <article>
-          <h3>Backed by real lab papers</h3>
-          <p>
-            Every quantum simulation cites the peer-reviewed experiments behind it, so you can
-            trace each idea straight back to how physicists measured it in the lab.
-          </p>
-        </article>
+    <section id="notes" class="author-note" aria-label="Project notes and numerical methods">
+      <div class="note-card">
+        <h2>About this project &amp; the math underneath</h2>
+        <p>
+          <em>Physika</em> (φυσικά) is the Greek word for the study of nature. I put this site together as an ongoing
+          personal project to build visual intuition for modern physics without hiding behind hand-wavy metaphors.
+        </p>
+        <p>
+          Rather than pre-baked animations, each simulation computes its behavior live from the underlying models:
+          inverse-CDF Monte Carlo sampling of the density-matrix double-slit distribution (<em>V</em><sup>2</sup> + <em>D</em><sup>2</sup> = 1),
+          exact spin-singlet joint probabilities for the CHSH Bell test and Ekert E91 key distribution,
+          Lorentz transformations for light clocks and Doppler shifts, numerical integration of the flat &Lambda;CDM Friedmann equation
+          with Planck 2018 parameters, and Schwarzschild gravitational time dilation.
+        </p>
+        <p class="note-links">
+          All code is open and readable on <a href="https://github.com/Nirbaan13/playing-with-physika" target="_blank" rel="noopener">GitHub</a>.
+        </p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>Playing with Physika &middot; Interactive Physics Observatory</p>
+    <p>Playing with Physika &middot; Built by Nirbaan</p>
   </footer>
 </body>
 </html>
